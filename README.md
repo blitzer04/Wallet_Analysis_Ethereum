@@ -14,6 +14,14 @@ The dashboard uses a high-performance architecture to ensure that even "whale" w
 
 ---
 
+## Run on Dune
+
+1. Open the dashboard above and enter an Ethereum address in `wallet address:` (a `0x`-prefixed address is accepted).
+2. Set `Time Period` (for example, `Past Week`, `Past Month`, or `All Time`) and run the dashboard. Use an address you are comfortable querying publicly.
+3. To reproduce an individual panel, open the corresponding SQL file from this repository in Dune and supply the same two parameters.
+
+**Coverage:** Ethereum mainnet only. The transaction counter draws on top-level transactions, internal traces, and decoded ERC-20, ERC-721, and ERC-1155 transfer events; gas and counterparty panels use top-level transactions. NFT transfer activity and indexed marketplace sales are separate views. The panels are not a complete wallet ledger or a cost-basis calculation.
+
 ## 🔍 Query Breakdown
 
 ### 1. Gas Spend Counter
